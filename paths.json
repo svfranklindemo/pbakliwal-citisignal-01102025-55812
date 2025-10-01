@@ -1,19 +1,21 @@
 {
     "mappings": [
-      "/content/pbakliwal/eds-citisignal-source/:/",
-      "/content/pbakliwal/eds-citisignal-source/configuration:/.helix/config.json",
-      "/content/pbakliwal/eds-citisignal-source/metadata:/metadata.json",
-      "/content/pbakliwal/eds-citisignal-source/configs:/configs.json",
-      "/content/pbakliwal/eds-citisignal-source/configs-stage:/configs-stage.json",
-      "/content/pbakliwal/eds-citisignal-source/configs-dev:/configs-dev.json",
-      "/content/pbakliwal/eds-citisignal-source/redirects:/redirects.json",
-      "/content/pbakliwal/eds-citisignal-source/placeholders:/placeholders.json",
-      "/content/pbakliwal/eds-citisignal-source/products/recommended-products:/products/recommended-products.json",
-      "/content/pbakliwal/eds-citisignal-source/enrichment/enrichment:/enrichment/enrichment.json",
-      "/content/pbakliwal/eds-citisignal-source/images/products/:/images/products/"
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/:/",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/configuration:/.helix/config.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/metadata:/metadata.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/configs:/configs.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/configs-stage:/configs-stage.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/configs-dev:/configs-dev.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/redirects:/redirects.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/placeholders:/placeholders.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/products/recommended-products:/products/recommended-products.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/enrichment/enrichment:/enrichment/enrichment.json",
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/images/products/:/images/products/"
     ],
     "includes": [
-      "/content/pbakliwal/eds-citisignal-source",
-      "/content/dam/citisignal/images/products/"
+      "/content/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/",
+      "/content/dam/citisignal/images/products/",
+"/content/dam/pbakliwal/3d75fac3-a7b5-4b19-846f-9de79f0e63b8/",
+"/content/dam/citisignal-assets/"
     ]
 }
